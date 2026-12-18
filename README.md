@@ -1,4 +1,4 @@
-# Music Rankings
+# Music Ranker
 
 A personal full-stack web app for tracking and ranking the songs I 
 listen to each month. It replaces my older Java Swing app, rebuilt as a

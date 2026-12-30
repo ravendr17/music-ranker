@@ -1,8 +1,9 @@
 import express from "express";
+import { env } from "./env.js";
 
 const app = express();
 
-const PORT = process.env.PORT || 3000;
+const PORT = env.PORT;
 
 app.get("/", (_, res) => {
   res.json({message: "Music Ranker"});
